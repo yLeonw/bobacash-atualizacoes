@@ -1,4 +1,4 @@
 {
- "versao": "1.5",
- "notas": "- O app avisa quando sai versão nova e atualiza por aqui mesmo\n- Tela de novidades depois de cada atualização\n- Primeira tela sem rolagem\n- Criar conta e entrar com e-mail, com os dados salvos na nuvem"
+ "versao": "2.0",
+ "notas": "- Lembretes seus, com dia, hora e repetição\n- Escolha quando ser avisado das contas, com lembrete diário, resumo semanal e alerta de limite\n- Perguntar: responde no celular ou com o Gemini, usando a sua chave\n- Gastos de um toque na tela inicial\n- Assinaturas e contas fixas, com o total por ano\n- Quem me deve, com cobrança pelo WhatsApp"
 }

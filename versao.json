@@ -1,4 +1,4 @@
 {
- "versao": "2.3",
- "notas": "- O quadro \"Neste mês\" agora mostra a conta: o que você tinha, o que entrou, o que saiu e o que tem hoje\n- Atalho \"Saldo errado?\" para acertar sem virar gasto"
+ "versao": "2.4",
+ "notas": "- Ícones novos em emoji 3D\n- Roda para escolher a categoria\n- Gráficos animados com o total no meio\n- Barra de baixo com marcador que desliza\n- Os números do saldo rolam quando o valor muda\n- Um brilho percorre a caixa de registrar por frase\n- Blocos entram em foco, botões brilham e respondem ao toque, metas ganham anel de progresso"
 }

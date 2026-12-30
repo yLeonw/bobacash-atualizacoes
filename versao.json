@@ -1,4 +1,4 @@
 {
- "versao": "2.2",
- "notas": "- Juntos agora tem botão na barra de baixo\n- Tela nova com abas: resumo, metas, planos, extrato e grupo\n- Combinado do mês, recados e valores rápidos"
+ "versao": "2.3",
+ "notas": "- O quadro \"Neste mês\" agora mostra a conta: o que você tinha, o que entrou, o que saiu e o que tem hoje\n- Atalho \"Saldo errado?\" para acertar sem virar gasto"
 }
